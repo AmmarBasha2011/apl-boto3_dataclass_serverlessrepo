@@ -1,20 +1,20 @@
 {
-  "name": "boto3_dataclass_serverlessrepo",
-  "package": "boto3_dataclass_serverlessrepo",
-  "version": "1.0.0",
-  "title": "مكتبة boto3_dataclass_serverlessrepo للغة APL",
-  "description": "مكتبة boto3_dataclass_serverlessrepo للغة APL. كلمات عربية للغة APL تلف حزمة boto3_dataclass_serverlessrepo.",
-  "entry": "boto3_dataclass_serverlessrepo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boto3_dataclass_serverlessrepo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boto3_dataclass_serverlessrepo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_serverlessrepo"
+ "name": "boto3_dataclass_serverlessrepo",
+ "package": "boto3_dataclass_serverlessrepo",
+ "version": "1.0.0",
+ "title": "مكتبة boto3_dataclass_serverlessrepo للغة APL",
+ "description": "موديلات dataclass لخدمة serverlessrepo في boto3 بأسماء عربية: استجابات إنشاء التطبيقات وأسمائها.",
+ "entry": "boto3_dataclass_serverlessrepo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boto3_dataclass_serverlessrepo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boto3_dataclass_serverlessrepo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_serverlessrepo"
 }
